@@ -6,7 +6,7 @@ int main()
     int arr1[] = {3,5,10,4,6};
     int arr2[] = {12,4,7,2,5};
     int union_array[20];
-
+    int comparison = 0;
 
     int count = sizeof(arr1)/sizeof(int);
 
@@ -22,12 +22,15 @@ int main()
 
     // comparing and copying arr2 to union_array
 
-    for(int j = 0 ; j < ((sizeof(arr2)/sizeof(int))) ; j++)
+    int size2 = sizeof(arr2)/sizeof(int);
+
+    for(int j = 0 ; j < size2 ; j++)
     {
         int yes = 0;
 
-        for(int k = 0 ; k < ((sizeof(arr2)/sizeof(int))) ; k++)
+        for(int k = 0 ; k < size2 ; k++)
         {
+            comparison++;
             if(arr2[j] == union_array[k])
             {
                 yes++;
@@ -43,6 +46,8 @@ int main()
     }
 
     // printing the merged array
+
+    printf("%d \n",comparison);
 
     for(int i = 0 ; i < count ; i++)
     {
