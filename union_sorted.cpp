@@ -38,4 +38,6 @@ int main()
     {
         printf("%d ",union_array[r]);
     }
+
+    // This program doesn't check for a edge case where both elements in a array are same
 }
